@@ -1,0 +1,7 @@
+component,environment,boundary,records,total_requests,total_storage_gb,avg_unit_cost
+compute,local,Compute (inside network boundary),6,32464,33,25.17
+compute,preview,Compute (inside network boundary),1,742,6,26.0
+network,local,Network boundary,1,2177,9,23.0
+network,preview,Network boundary,6,27522,45,26.5
+storage,local,Storage boundary,4,16522,20,23.5
+storage,preview,Storage boundary,6,32330,51,30.0

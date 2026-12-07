@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (practice-data.csv; 24 records),Accepted; summary written with 6 component/environment groups,"OK: 24 records validated; wrote summary with 6 groups; exit code 0",PASS,tests/normal.log; output/normal-summary.csv
+T02,Missing or empty input (header only; no data rows),Rejected with clear message; no output file; exit code 1,"REJECTED - no data rows: input is empty; exit code 1; no summary written",PASS,tests/empty.log (fixture tests/empty.csv)
+T03,Constraint violation (storage_gb=-5; allowed 1..10),Rejected naming the line and field; exit code 1,"REJECTED - line 2: storage_gb=-5 outside allowed range 1..10; exit code 1",PASS,tests/violation.log (fixture tests/violation.csv)
+T04,Missing value in a field (requests blank),Rejected; value not silently replaced; exit code 1,"REJECTED - line 2: missing requests; exit code 1",PASS,tests/missing.log (fixture tests/missing.csv)
